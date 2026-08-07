@@ -1,9 +1,9 @@
 <?php
 // Mendefinisikan array multidimensi menggunakan []
 $orang = [
-    ["Nama" => "agus", "Umur" => 25],
-    ["Nama" => "budi", "Umur" => 30],
-    ["Nama" => "agung", "Umur" => 35]
+    ["Nama" => "agus", "Umur" => 28],
+    ["Nama" => "budi", "Umur" => 15],
+    ["Nama" => "agung", "Umur" => 22]
 ];
 
 // Mengakses elemen array multidimensi

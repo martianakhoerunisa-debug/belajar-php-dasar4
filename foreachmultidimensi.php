@@ -1,8 +1,8 @@
 <?php
 $orang = [
-    ["Nama" => "Aries", "Umur" => 17],
-    ["Nama" => "Buana", "Umur" => 20],
-    ["Nama" => "Chaca", "Umur" => 16]
+    ["Nama" => "tiara", "Umur" => 17],
+    ["Nama" => "tiana", "Umur" => 20],
+    ["Nama" => "fitri", "Umur" => 16]
 ];
 
 foreach ($orang as $individu) {

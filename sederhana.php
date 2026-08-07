@@ -1,4 +1,4 @@
 <?php
 
-$buah = ["apel", "mangga", "jeruk"];
-echo $buah[0]; // Output: apel
+$buah = ["pisang", "mangga", "jeruk"];
+echo $buah[0]; // Output: pisang

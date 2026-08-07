@@ -5,5 +5,5 @@ echo $buah[0]; // Output: apel
 
 echo "<br>";
 
-$nama = array("budi", "agus", "agung", "andre");
-echo $nama[2];
+$nama = array("Alice", "Bob", "Charlie", "David");
+echo $nama[2]; // Output: Charlie

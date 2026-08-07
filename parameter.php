@@ -3,5 +3,5 @@ function sapa($nama) {
     echo "Halo, $nama!";
 }
 
-sapa("Aries"); // Output: Halo, Aries!
-sapa("Buana");   // Output: Halo, Buana!
+sapa("Tiana"); // Output: Halo, Tiana!
+sapa("Adam");   // Output: Halo, Adam!

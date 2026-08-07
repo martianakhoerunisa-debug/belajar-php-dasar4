@@ -1,5 +1,5 @@
 <?php
-$buah = ["Apel", "Jeruk", "Mangga", "Pisang"];
+$buah = ["Anggur", "Jeruk", "Mangga", "Pisang"];
 
 foreach ($buah as $item) {
     echo "Buah: $item <br>";

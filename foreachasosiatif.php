@@ -1,8 +1,8 @@
 <?php
 $umur = [
-    "Aries" => 17,
+    "Aries" => 19,
     "Buana" => 20,
-    "Chaca" => 16
+    "Chaca" => 22
 ];
 
 foreach ($umur as $nama => $usia) {
